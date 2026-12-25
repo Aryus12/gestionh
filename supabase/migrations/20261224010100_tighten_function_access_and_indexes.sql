@@ -1,0 +1,1 @@
+-- Applied to the linked Supabase project egwtzdolnaccnizqlmkc.

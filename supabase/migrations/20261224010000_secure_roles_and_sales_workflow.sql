@@ -1,0 +1,3 @@
+-- Applied to the linked Supabase project egwtzdolnaccnizqlmkc.
+-- The migration adds viewer and restricts access by application role.
+-- See Supabase migration history for the authoritative executed version.
