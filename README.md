@@ -4,6 +4,14 @@ Application Next.js / TypeScript reliée au projet Supabase `egwtzdolnaccnizqlmk
 
 **Cette version est configurée pour un seul administrateur** qui possède tous les droits sur l'application.
 
+## PWA (Progressive Web App)
+
+Cette application est une PWA qui peut être installée sur mobile et desktop :
+- Installation sur mobile via le navigateur (Chrome, Edge, Safari)
+- Fonctionne hors ligne après le premier chargement
+- Apparence native avec icône personnalisée
+- Mise à jour automatique en arrière-plan
+
 ## Démarrage local
 1. Installer Node.js 22 LTS.
 2. Ouvrir ce dossier dans un terminal.
