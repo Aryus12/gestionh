@@ -1,4 +1,3 @@
-import type {Metadata, Viewport} from "next";import "./globals.css";import {AuthProvider} from "@/components/AuthProvider";
-export const metadata:Metadata={title:"H & H Gestion",description:"Logiciel de gestion commerciale et de boutique",manifest:"/manifest.json",appleWebApp:{capable:true,title:"H & H Gestion",statusBarStyle:"default"}};
-export const viewport:Viewport={themeColor:"#176b4b",width:"device-width",initialScale:1,maximumScale:1,userScalable:false};
-export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="fr"><head><link rel="icon" href="/icon.svg" type="image/svg+xml"/><link rel="apple-touch-icon" href="/icon.svg"/></head><body><AuthProvider>{children}</AuthProvider></body></html>}
+import type {Metadata} from "next";import "./globals.css";import {AuthProvider} from "@/components/AuthProvider";
+export const metadata:Metadata={title:"H & H Gestion",description:"Logiciel de gestion commerciale et de boutique"};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="fr"><body><AuthProvider>{children}</AuthProvider></body></html>}
