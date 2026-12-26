@@ -8,6 +8,7 @@ const config: NextConfig = {
   typescript: {
     ignoreBuildErrors: false,
   },
+  // Clean deployment - v2
 };
 
 export default config;
