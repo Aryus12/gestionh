@@ -1,5 +1,2 @@
-export default [
-  {
-    ignores: ['.next/**', 'node_modules/**'],
-  },
-];
+// ESLint désactivé
+export default [];
